@@ -16,6 +16,15 @@ li{
     font-size: larger;
 }
 
+.navbar .nav-link.active {
+    background-color: rgb(50, 194, 241);
+    border-radius: 1rem;
+}
+
+.form-group .contact-label{
+    padding: 18px 0 5px;
+}
+
 footer {
     position: fixed;
     left: 0;
