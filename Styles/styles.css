@@ -1,9 +1,20 @@
+:root{
+    --card-height: 17em;
+}
+
 body{
     background-color: rgb(219, 235, 240);
+    padding-top: 86px;
 }
+
+
 
 nav{
     background: linear-gradient(to right, lightblue, rgb(236, 51, 236));
+    position: fixed !important;
+    width: 100%;
+    z-index: 999;
+    top: 0;
 }
 
 li{
@@ -16,17 +27,123 @@ li{
     font-size: larger;
 }
 
+.navbar .navbar-toggler {
+    border-color: rgba(0, 0, 0, 0.5);
+    margin-right: 0.5rem;
+}
+
 .navbar .nav-link.active {
     background-color: rgb(50, 194, 241);
     border-radius: 1rem;
+}
+
+.headings {
+    position: relative;
+    margin-left: 1.9vw;
+    top: 2vh;
 }
 
 .form-group .contact-label{
     padding: 18px 0 5px;
 }
 
+.overlay-text{
+    color: rgb(249, 253, 255);
+    white-space: nowrap;
+    font-size: 5vw;
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.overlay-content{
+    position: absolute;
+    top: 20vw;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3vw;
+}
+
+.download-button{
+    padding: 1.5vw 3vw;
+    background-color: rgb(25, 194, 25);
+    font-size: 2.5vw;
+    font-family: "Gasoek One", impact;
+    color: white;
+    text-decoration: none;
+    border-radius: 5em;
+    white-space: no;
+}
+
+.download-button:hover{
+    color: rgb(207, 207, 207);
+    background-color: rgb(6, 136, 6);
+}
+
+.card-spacing{
+    min-height: var(--card-height);
+    width: 87.5%; 
+    margin-left: auto;
+    margin-right: auto;
+    top: 2vw;
+    border-radius: 2rem;
+}
+
+.rounded-card-img{
+    width: 100%;
+    height: var(--card-height);
+    border-top-left-radius: 2rem !important;
+    border-bottom-left-radius: 2rem !important;
+    padding-right: 0rem;
+    object-fit: cover;
+}
+
+.rounded-card-img-right{
+    width: 100%;
+    height: var(--card-height);
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    border-top-right-radius: 2rem !important;
+    border-bottom-right-radius: 2rem !important;
+    object-fit: cover;
+}
+
+.card .headshot-photo{
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50% !important;
+    object-fit: cover;
+    object-position: center top;
+    margin: 0 auto;
+}
+
+h1.about-section{
+    padding-top: 1.4rem;
+    text-align: center;
+}
+
+h2.about-section{
+    padding-left: 0.4rem;
+}
+
+p.about-section{
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+    font-size: large;
+}
+
+br{
+    display: block;
+    content: "";
+    margin-top: 2px;
+}
+
 footer {
-    position: fixed;
+    position: sticky;
     left: 0;
     bottom: 0;
     width: 100%;
@@ -34,5 +151,32 @@ footer {
     color: white;
     text-align: center;
     padding: 10px;
-    font-size: 0.5rem;
+    font-size: 1rem;
+}
+
+@media (max-width: 767px){
+    footer{
+        position: fixed;
+    }
+    .card-spacing .rounded-card-img,
+    .card-spacing .rounded-card-img-right {
+        height: 12rem;
+        border-radius: 2rem 2rem 0 0 !important;
+    }
+    .small-card-text{
+        text-align: center;
+        padding: 0;
+    }
+}
+
+@media (max-width: 899px){
+    .download-buttons {
+        column-gap: 0.5rem !important;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .download-buttons a img{
+        margin: 0em 0em !important;
+    }
 }

@@ -2,6 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Home Page</title>
         <!-- CSS only -->
         <link
@@ -10,41 +11,143 @@
             integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
             crossorigin="anonymous">
         <link href="Styles/styles.css" rel="stylesheet">
-
+        <!--Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Chango&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap" rel="stylesheet">
     </head>
     <body>
-        <nav class="navbar" data-bs-theme="dark">
-            <a class="navbar-brand logo" href="#">
-                <img src="Images/Logo.png" alt="Project Allostasis Logo" width="60" height="60">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <ul class="nav nav-pills justify-content-end" >
-                <li class ="nav-item dropdown" data-bs-theme="dark">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Product</a>
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="download.html">Download</a></li>
-                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+        <!--Navbar-->
+        <nav class="navbar navbar-expand-md navbar-light" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand logo" href="#">
+                    <img style="margin-left: 0.5em;" src="Images/Logo.png" alt="Project Allostasis Logo" width="60" height="60">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLinks" aria-controls="navbarLinks" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarLinks">
+                    <ul class="nav nav-pills flex-column flex-md-row justify-content-end">
+                        <li class="nav-item dropdown" data-bs-theme="dark">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Product</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="download.html">Download</a></li>
+                                <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="reviews.html">Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a style="margin-right: 0.75em;" class="nav-link" href="contact.html">Contact</a>
+                        </li>
                     </ul>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="reviews.html">Reviews</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="about.html">About</a>
-                </li>
-                <li class="nav-item">
-                    <a style="margin-right: 0.75em;" class="nav-link" href="contact.html">Contact</a>
-                </li>
-            </ul>
+                </div>
+            </div>
         </nav>
+        <!--Jumbotron Image & Download Button-->
+        <div class="img-container">
+            <img style="width: 100%; max-height: 100vh;" src="Images/recovery.jpg" alt="Two People Hugging in a Support Group">
+            <div class="overlay-content">
+                <div class="overlay-text" style="font-family: Chango;">Project Allostasis</div>
+                <a class="download-button" href="download.html">Download Now</a>
+            </div>
+        </div>
+        <!--Cards-->
+        <h2 class="headings">What is <b>Project Allostasis</b>?</h2>
+        
+        <div class="card mb-3 card-spacing">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="Images/neural-brain.jpg" class="img-fluid rounded-start rounded-card-img" alt="Brain with neural connections">
+                </div>
+                <div class="col-md-8">
+                <div class="card-body">
+                    <h5 style="font-size: 140%;" class="card-title">Recovery Backed by Science</h5>
+                    <p style="font-size: 100%;" class="card-text">Project Allostasis is built around the idea 
+                        that successful addiction recovery requires more than willpower alone. By incorporating 
+                        evidence-based approaches from behavioral science and psychology, the app aims to help 
+                        users understand their habits, recognize their triggers, and develop healthier behavioral 
+                        patterns. Through scientifically informed tools and personalized guidance, we strive to 
+                        make the recovery process more structured, accessible, and manageable.</p>
+                </div>
+                <p style="font-size: 90%; padding-left: 0.5rem;" class="small-card-text"><small class="text-muted">Generated By ChatGPT</small></p>
+                </div>
+            </div>
+        </div>
 
-        <footer class="footer page-footer font-small ">
-            <div class="container">
-                <div class="row">
-                    <span class="text-muted">&copy; Art Hendela, 2021 |
-                        Terms Of Use | Privacy Statement</span>
+        <div class="card text-end mb-3 card-spacing mx-auto">
+            <div class="row flex-md-row-reverse g-0">
+                <div class="col-md-4">
+                    <img src="Images/mobile-mockup.jpg" class="img-fluid rounded-end rounded-card-img rounded-card-img-right" alt="Mobile Mockups of the Project Allostasis App">
+                </div>
+                <div class="col-md-8">
+                <div class="card-body">
+                    <h5 style="font-size: 140%;" class="card-title">One App. Multiple Addictions.</h5>
+                    <p style="font-size: 100%;" class="card-text">Most habit-tracking and recovery tools focus 
+                        on addressing one addiction at a time. Project Allostasis takes a different approach by 
+                        bringing multiple recovery goals together under one platform. Whether you're working to 
+                        overcome nicotine dependence, excessive screen time, compulsive behaviors, or other 
+                        unhealthy habits, our goal is to provide the tools you need to monitor your progress, 
+                        identify behavioral patterns, and work toward lasting change.</p>
+                </div>
+                <p style="font-size: 90%; padding-right: 0.5rem;" class="small-card-text"><small class="text-muted">Generated By ChatGPT</small></p>
+                </div>
+            </div>
+        </div>
+        
+        <!--Reviews-->
+
+        <h2 style="text-align: center; padding: 4rem 0 3rem;">Reviews</h2>
+        <div style="width:85%; margin-bottom: 3rem;" class="card-group gap-3 mx-auto">
+            <div class="card text-center">
+                <img src="Images/headshot-1.jpg" class="card-img-top headshot-photo" alt="Professional Headshot of Adam Liam">
+                <div class="card-body">
+                <h5 class="card-title">Adam Liam</h5>
+                <p class="card-text">Project Allostasis has completely changed how I approach recovery. 
+                    Being able to track multiple habits in one place has made everything feel much less 
+                    overwhelming. I especially love being able to see my progress over time!</p>
+                </div>
+                <div class="card-footer">
+                <small class="text-body-secondary">Sample Review Given: 6/12/2026</small>
+                </div>
+            </div>
+            <div class="card text-center">
+                <img src="Images/headshot-2.jpg" class="card-img-top headshot-photo" alt="Professional Headshot of Angela Rodriguez">
+                <div class="card-body">
+                <h5 class="card-title">Angela Rodriguez</h5>
+                <p class="card-text">The trigger-tracking feature has been incredibly helpful. 
+                    I've started recognizing patterns in my behavior that I never really paid attention 
+                    to before. It feels great to finally have a better understanding of my habits.</p>
+                </div>
+                <div class="card-footer">
+                <small class="text-body-secondary">Sample Review Given: 10/4/2026</small>
+                </div>
+            </div>
+            <div class="card text-center">
+                <img src="Images/headshot-3.jpg" class="card-img-top headshot-photo" alt="Professional Headshot of James Carie">
+                <div class="card-body">
+                <h5 class="card-title">James Carie</h5>
+                <p class="card-text">What I appreciate most about Project Allostasis is that it doesn't 
+                    make recovery feel like an all-or-nothing process. The app encourages me to keep improving, 
+                    even when I experience setbacks. It's become a really useful part of my daily routine.</p>
+                </div>
+                <div class="card-footer">
+                <small class="text-body-secondary">Sample Review Given: 5/9/2026</small>
+                </div>
+            </div>
+        </div>
+
+        <!--Footer-->
+        <footer class="footer page-footer">
+            <div class="img-container">
+                <div class="row g-0">
+                    <span class="text-muted">&copy; Syed Haider, 2026 |
+                        <a href="TOS.html">Terms Of Use</a> | <a href="privacy.html">Privacy Statement</a> | <a href="contact.html">Contact Us</a></span>
                 </div>
             </div>
         </footer>

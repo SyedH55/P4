@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>About Us</title>
         <!-- CSS only -->
         <link
@@ -11,14 +13,15 @@
         <link href="Styles/styles.css" rel="stylesheet">
     </head>
     <body>
-        <nav class="navbar" data-bs-theme="dark">
+        <nav class="navbar navbar-expand-md navbar-light" data-bs-theme="dark">
             <a class="navbar-brand logo" href="index.html">
-                <img src="Images/Logo.png" alt="Project Allostasis Logo" width="60" height="60">
+                <img style="margin-left: 0.5em;" src="Images/Logo.png" alt="Project Allostasis Logo" width="60" height="60">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLinks" aria-controls="navbarLinks" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <ul class="nav nav-pills justify-content-end" >
+            <div class="collapse navbar-collapse justify-content-end" id="navbarLinks">
+            <ul class="nav nav-pills flex-column flex-md-row justify-content-end">
                 <li class ="nav-item dropdown" data-bs-theme="dark">
                     <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Product</a>
                     <ul class="dropdown-menu">
@@ -36,8 +39,140 @@
                     <a style="margin-right: 0.75em" class="nav-link" href="contact.html">Contact</a>
                 </li>
             </ul>
+            </div>
         </nav>
+        <!--Pricing Cards-->
+        <div style="width:85%; margin-bottom: 3rem; margin-top: 3rem;" class="card-group gap-3 mx-auto">
+            <div class="card text-center mb-3" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">Free</h5>
+                    <p class="card-text">$0/month</p>
+                    <p class="card-text">Get started with the essential tools for building healthier habits.</p>
+                    <p class="card-text" style="text-align: left;"><b>Includes</b>:</p>
+                    <ul style="text-align: left;">
+                        <li>Track up to 2 goals</li>
+                        <li>Basic progress tracking</li>
+                        <li>Trigger journal</li>
+                        <li>Daily check-ins</li>
+                        <li>Basic reminders</li>
+                        <li>Access to educational resources</li>
+                        <li>Community support groups</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="background-color: rgb(6, 136, 6);">Subscribe</a>
+                </div>
+            </div>
+            <div class="card text-center mb-3" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">Premium</h5>
+                    <p class="card-text">$14.99/month</p>
+                    <p class="card-text">Our most complete plan for users who want access to the full range of features.</p>
+                    <p class="card-text" style="text-align: left;"><b>Includes everything in Basic, plus</b>:</p>
+                    <ul style="text-align: left;">
+                        <li>Unlimited goals</li>
+                        <li>Advanced trigger analysis</li>
+                        <li>Personalized recovery insights</li>
+                        <li>Access to premium support resources</li>
+                        <li>Therapy and professional-support resources</li>
+                        <li>Advanced progress reports</li>
+                        <li>Customizable dashboard</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="background-color: rgb(6, 136, 6);">Subscribe</a>
+                </div>
+            </div>
+            <div class="card text-center mb-3" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">Basic</h5>
+                    <p class="card-text">$7.99/month</p>
+                    <p class="card-text">Our most complete plan for users who want access to the full range of features.</p>
+                    <p class="card-text" style="text-align: left;"><b>Includes everything in Free, plus</b>:</p>
+                    <ul style="text-align: left;">
+                        <li>Track up to 5 goals</li>
+                        <li>Advanced progress statistics</li>
+                        <li>Personalized recovery insights</li>
+                        <li>Unlimited trigger tracking</li>
+                        <li>Personalized reminders</li>
+                        <li>Personalized habit plans</li>
+                        <li>Expanded educational resources</li>
+                        <li>Additional support-group features</li>
+                        <li>Priority customer support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="background-color: rgb(6, 136, 6);">Subscribe</a>
+                </div>
+            </div>
+        </div>
 
+        <!--Frequently Asked Questions-->
+        <h2 style="padding-left: 2rem; padding-bottom: 2rem;">Frequently Asked Questions</h2>
+        <div class="container mt-3">
+            <table class="table table-bordered" style="border-color: black;">
+                <thead>
+                <tr>
+                    <th>Questions</th>
+                    <th>Answers</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>What is Project Allostasis?</td>
+                    <td>Project Allostasis is an addiction recovery application designed to 
+                        help individuals overcome multiple addictive behaviors simultaneously. 
+                        The app combines scientifically informed recovery techniques with 
+                        practical tools such as habit tracking, trigger identification, progress 
+                        monitoring, and access to support resources.</td>
+                </tr>
+                <tr>
+                    <td>How does Project Allostasis help with addiction recovery?</td>
+                    <td>The app aims to support recovery through several approaches, including 
+                        identifying behavioral triggers, monitoring daily progress, establishing 
+                        healthier routines, and providing access to educational and professional
+                         resources. These features are designed to help users better understand 
+                         their behaviors and develop strategies for managing them.</td>
+                </tr>
+                <tr>
+                    <td>Can I work on overcoming multiple addictions at the same time?</td>
+                    <td>Absolutely! One of the primary goals of Project Allostasis is to allow 
+                        users to monitor and manage multiple recovery goals within a single 
+                        application. Rather than focusing exclusively on one addictive behavior, 
+                        users can create individual goals and track their progress through a 
+                        centralized dashboard.</td>
+                </tr>
+                <tr>
+                    <td>Is Project Allostasis scientifically backed?</td>
+                    <td>Project Allostasis aims to incorporate evidence-based approaches drawn 
+                        from behavioral psychology, addiction research, and neuroscience. 
+                        Features will be developed with established recovery principles in mind. 
+                        We also recognize that addiction is complex and that different approaches 
+                        may work differently for different individuals.</td>
+                </tr>
+                <tr>
+                    <td>Is my personal information and recovery progress private?</td>
+                    <td>We recognize that addiction recovery is a deeply personal experience. 
+                        Project Allostasis aims to prioritize user privacy by protecting personal 
+                        information and recovery-related data. Our eventual privacy policy will 
+                        explain what information is collected, how it is stored, and how it is 
+                        used.</td>
+                </tr>
+                <tr>
+                    <td>Can Project Allostasis replace professional therapy or addiction treatment?</td>
+                    <td>No. Project Allostasis is designed to serve as a supplementary recovery 
+                        tool, not a replacement for professional medical treatment, therapy, or 
+                        counseling. Although the app provides tools and educational resources to 
+                        support recovery, individuals experiencing addiction may benefit from 
+                        working with qualified healthcare professionals.</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        <!--Footer-->
+        <footer class="footer page-footer">
+            <div class="img-container">
+                <div class="row g-0">
+                    <span class="text-muted">&copy; Syed Haider, 2026 |
+                        <a href="TOS.html">Terms Of Use</a> | <a href="privacy.html">Privacy Statement</a> | <a href="contact.html">Contact Us</a></span>
+                </div>
+            </div>
+        </footer>
         <!-- Javascript Bundle with Popper -->
         <script
             src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
